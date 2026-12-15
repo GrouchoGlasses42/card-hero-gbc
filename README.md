@@ -42,11 +42,17 @@ that has the values in the first table.
 
 ## Play the game
 
-- Use a Game Boy Color, a Game Boy Advance or an emulator in Game Boy Color
-  mode.
-- Do not use the mode of the original Game Boy. We tested the patch only in
-  Game Boy Color mode.
-- Start a new game. We did not test save files from the Japanese game.
+You must start the game in Game Boy Color mode (CGB mode). Do not use the
+black and white Game Boy mode (DMG mode). The English text in DMG mode is not
+finished. The game can start in DMG mode, but some screens will not be
+correct.
+
+1. Use a Game Boy Color, a Game Boy Advance or an emulator.
+2. If your emulator or device lets you select the Game Boy model, select
+   Game Boy Color (CGB). Do not select Game Boy (DMG).
+3. If your device has a Game Boy core and a Game Boy Color core (for example
+   the Analogue Pocket), use the Game Boy Color core.
+4. Start a new game. We did not test save files from the Japanese game.
 
 ## Status
 
