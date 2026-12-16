@@ -34,8 +34,8 @@ The patch operates only with this ROM:
 
    | Property | Value |
    | --- | --- |
-   | CRC32 | `8A967F79` |
-   | SHA-1 | `7e169676ce9d124453849e1a67ab1588248532ec` |
+   | CRC32 | `F9699D42` |
+   | SHA-1 | `e35bbca1371941c736f809e99a678769b5e6f1e8` |
 
 If the values are different, your ROM is not the correct version. Use a ROM
 that has the values in the first table.
@@ -63,10 +63,20 @@ find errors.
 If you find an error or a Japanese text, open an
 [issue](../../issues). Add a screenshot and tell us where it occurs.
 
+## Link cable play
+
+From v0.9.2, two Game Boy Color consoles with a link cable can battle and
+trade cards. On the two consoles, select Link in the title menu, then Link
+Up. Both consoles must use the same version of the patch.
+
+At the start of the game, Link is grey and a notice shows. As in the
+Japanese game, Link becomes available (black) later in the story.
+
 ## Known limits
 
-- This version does not include link cable play (battle and trade with a
-  second Game Boy). The title menu does not show the link option.
+- We tested link cable play with two linked games in an emulator (mGBA). We
+  did not test it on real hardware. If you play it on real hardware, tell us
+  the result.
 - Some small texts can stay in Japanese. Tell us if you find one.
 
 ## Our tools
