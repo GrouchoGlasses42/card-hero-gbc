@@ -34,8 +34,8 @@ The patch operates only with this ROM:
 
    | Property | Value |
    | --- | --- |
-   | CRC32 | `F9699D42` |
-   | SHA-1 | `e35bbca1371941c736f809e99a678769b5e6f1e8` |
+   | CRC32 | `6C41CAF2` |
+   | SHA-1 | `fb8e819904d044c116027b886c9f0ff0dd630442` |
 
 If the values are different, your ROM is not the correct version. Use a ROM
 that has the values in the first table.
