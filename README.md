@@ -56,9 +56,9 @@ correct.
 
 ## Status
 
-All single-player text is in English: the story, the menus, the cards, the
-battles and the text in the graphics. We continue to play the full game to
-find errors.
+Version 1.0 is complete. All single-player text is in English: the story,
+the menus, the cards, the battles and the text in the graphics. The link
+cable screens are also in English. We found no more errors after v0.9.3.
 
 If you find an error or a Japanese text, open an
 [issue](../../issues). Add a screenshot and tell us where it occurs.
